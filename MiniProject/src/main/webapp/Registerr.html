@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>E-Commerce Registration</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#4e54c8,#8f94fb);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+    padding:40px 0;
+}
+
+.container{
+    width:420px;
+    background:#fff;
+    padding:30px;
+    border-radius:12px;
+    box-shadow:0 8px 20px rgba(0,0,0,0.3);
+}
+
+h2{
+    text-align:center;
+    color:#4e54c8;
+    margin-bottom:20px;
+}
+
+.input-box{
+    margin-bottom:15px;
+}
+
+.input-box label{
+    display:block;
+    margin-bottom:5px;
+    font-weight:bold;
+}
+
+.input-box input,
+.input-box textarea{
+    width:100%;
+    padding:10px;
+    border:1px solid #ccc;
+    border-radius:6px;
+    font-size:15px;
+}
+
+.gender{
+    margin-bottom:15px;
+}
+
+.gender label{
+    font-weight:bold;
+}
+
+.gender input{
+    margin-left:10px;
+}
+
+button{
+    width:100%;
+    padding:12px;
+    background:#4e54c8;
+    color:white;
+    border:none;
+    border-radius:6px;
+    font-size:17px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#3942b0;
+}
+
+.login{
+    text-align:center;
+    margin-top:15px;
+}
+
+.login a{
+    text-decoration:none;
+    color:#4e54c8;
+    font-weight:bold;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>Create Your Account</h2>
+
+<form action="RegisterrServlet" method="post">
+
+<div class="input-box">
+<label>Full Name</label>
+<input type="text" name="fullname" required>
+</div>
+
+<div class="input-box">
+<label>Email Address</label>
+<input type="email" name="email" required>
+</div>
+
+<div class="input-box">
+<label>Mobile Number</label>
+<input type="tel" name="mobile" pattern="[0-9]{10}" maxlength="10" required>
+</div>
+
+<div class="input-box">
+<label>Username</label>
+<input type="text" name="username" required>
+</div>
+
+<div class="input-box">
+<label>Password</label>
+<input type="password" name="password" required>
+</div>
+
+<div class="gender">
+<label>Gender</label><br><br>
+
+<input type="radio" name="gender" value="Male" required> Male
+<input type="radio" name="gender" value="Female"> Female
+<input type="radio" name="gender" value="Other"> Other
+</div>
+
+<div class="input-box">
+<label>Address</label>
+<textarea name="address" rows="4" required></textarea>
+</div>
+
+<button type="submit">Register</button>
+
+<div class="login">
+Already have an account?
+<a href="Loginn.html">Login</a>
+</div>
+
+</form>
+
+</div>
+
+</body>
+</html>
